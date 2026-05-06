@@ -1,0 +1,23 @@
+vllm==0.8.2
+transformers==4.51.0
+click==8.2.1
+pandas==2.3.2
+wandb
+google-search-results
+reportlab
+requests
+beautifulsoup4
+pillow
+# Qwen2.5-VL: verl RLHF dataloader (StrongerMAS/verl) imports qwen_vl_utils.process_image
+qwen-vl-utils
+fpdf
+FlagEmbedding
+faiss-cpu
+aioboto3
+ollama
+tenacity
+nano_vectordb
+spacy
+playwright
+pymupdf
+easyocr
